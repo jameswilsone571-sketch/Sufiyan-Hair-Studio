@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Sufiyan Hair Studio — Logo Mark</title>
+  <path d="M47.6 11.2A27 27 0 1 0 56.8 30" fill="none" stroke="#C5A46D" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M51 15.5c.8 3.2.6 6.6-.6 9.7" fill="none" stroke="#A69B8B" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="31" y="44" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-weight="600" font-size="39" fill="#C5A46D">S</text>
+  <path d="M13 44c8 7.5 21 10.5 33 7 3.6-1 6.6-2.8 8.8-5.2" fill="none" stroke="#A69B8B" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="50.5" cy="14.5" r="1.9" fill="#C5A46D"/>
+</svg>
